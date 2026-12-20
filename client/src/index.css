@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --color-brand-blue: #2874F0;
+  --color-brand-blue-dark: #1A56DB;
+  --color-brand-amber: #FF9F00;
+  --color-brand-orange: #FB641B;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f1f3f6;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
